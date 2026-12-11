@@ -1,8 +1,8 @@
 # Fluidez verbal
 
-Experimento de fluidez verbal semántica creado con PsychoPy Builder. En cada ensayo aparece el nombre de una categoría (animales, frutas, colores, etc.) y la persona dispone de 20 segundos para escribir todas las palabras que se le ocurran.
+Experimento de fluidez verbal semántica creado con PsychoPy Builder.
 
-Este repositorio contiene el experimento y las instrucciones para generar, de forma automática, un ejecutable para Windows, Linux y macOS. No es necesario tener PsychoPy instalado para usarlo.
+Este repositorio contiene el experimento y las instrucciones para generar, de forma automática, un ejecutable para Windows y Linux. No es necesario tener PsychoPy instalado para usarlo.
 
 ## Contenido
 
@@ -24,7 +24,7 @@ Los archivos descargables caducan pasado un tiempo (90 días por defecto), así 
 ## Cómo ejecutarlo
 
 - **Windows:** descomprime el archivo y abre `FluidezVerbal.exe` dentro de la carpeta `FluidezVerbal`.
-- **Linux y macOS:** el archivo descargado contiene un `.tar.gz`. Descomprímelo con `tar -xzf FluidezVerbal-<sistema>.tar.gz`, entra en la carpeta `FluidezVerbal` y ejecuta `./FluidezVerbal`.
+- **Linux:** el archivo descargado contiene un `.tar.gz`. Descomprímelo con `tar -xzf FluidezVerbal-<sistema>.tar.gz`, entra en la carpeta `FluidezVerbal` y ejecuta `./FluidezVerbal`.
 
 No muevas el ejecutable fuera de su carpeta: necesita la carpeta `_internal` y el archivo `categorias.xlsx` que están junto a él.
 
@@ -33,7 +33,6 @@ Al abrirlo aparece un cuadro para indicar el identificador del participante y la
 ### Posibles problemas
 
 - **Windows:** el SmartScreen puede avisar de que el programa es de un editor desconocido, porque el ejecutable no está firmado. Se puede continuar con "Más información → Ejecutar de todas formas".
-- **macOS:** Gatekeeper puede bloquear la primera ejecución por el mismo motivo. Se puede autorizar desde Ajustes del sistema → Privacidad y seguridad. El ejecutable generado es para Macs con chip Apple.
 - **Linux:** puede ser necesario tener instaladas las librerías del sistema para OpenGL y Qt (por ejemplo `libglu1-mesa` y `libxcb-cursor0` en Ubuntu/Debian).
 
 ## Datos de los participantes
